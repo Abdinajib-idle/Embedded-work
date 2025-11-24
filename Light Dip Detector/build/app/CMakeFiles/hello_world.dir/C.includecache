@@ -1,0 +1,36 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../app/include/display.h
+
+../app/include/light_sensor.h
+
+../hal/include/adc.h
+
+../hal/include/i2c.h
+stddef.h
+-
+
+/home/aidle/cmpt433/work/as2/app/src/display.c
+stddef.h
+-
+display.h
+/home/aidle/cmpt433/work/as2/app/src/display.h
+i2c.h
+/home/aidle/cmpt433/work/as2/app/src/i2c.h
+
+/home/aidle/cmpt433/work/as2/app/src/main.c
+adc.h
+/home/aidle/cmpt433/work/as2/app/src/adc.h
+i2c.h
+/home/aidle/cmpt433/work/as2/app/src/i2c.h
+light_sensor.h
+/home/aidle/cmpt433/work/as2/app/src/light_sensor.h
+display.h
+/home/aidle/cmpt433/work/as2/app/src/display.h
+

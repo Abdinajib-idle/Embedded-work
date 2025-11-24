@@ -1,0 +1,8 @@
+/home/aidle/cmpt433/work/as2/build/CMakeFiles/rebuild_cache.dir
+/home/aidle/cmpt433/work/as2/build/CMakeFiles/edit_cache.dir
+/home/aidle/cmpt433/work/as2/build/hal/CMakeFiles/rebuild_cache.dir
+/home/aidle/cmpt433/work/as2/build/hal/CMakeFiles/edit_cache.dir
+/home/aidle/cmpt433/work/as2/build/hal/CMakeFiles/hal.dir
+/home/aidle/cmpt433/work/as2/build/app/CMakeFiles/rebuild_cache.dir
+/home/aidle/cmpt433/work/as2/build/app/CMakeFiles/edit_cache.dir
+/home/aidle/cmpt433/work/as2/build/app/CMakeFiles/hello_world.dir

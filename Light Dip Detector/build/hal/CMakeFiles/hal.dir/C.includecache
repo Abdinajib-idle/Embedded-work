@@ -1,0 +1,26 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../hal/include/i2c.h
+stddef.h
+-
+
+/home/aidle/cmpt433/work/as2/hal/src/i2.c
+i2c.h
+/home/aidle/cmpt433/work/as2/hal/src/i2c.h
+stdio.h
+-
+unistd.h
+-
+fcntl.h
+-
+sys/ioctl.h
+-
+linux/i2c-dev.h
+-
+

@@ -1,0 +1,1 @@
+/usr/bin/cc -fsanitize=address CMakeFiles/hello_world.dir/src/display.c.o CMakeFiles/hello_world.dir/src/light_sensor.c.o CMakeFiles/hello_world.dir/src/main.c.o CMakeFiles/hello_world.dir/src/udp_server.c.o -o hello_world  ../hal/libhal.a 
